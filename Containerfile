@@ -18,8 +18,9 @@ RUN set -xe; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
-        rm -rf /var/cache/pkg/* /var/db/pkg/repos/*; \
-    fi
+        rm -rf /var/cache/pkg/*; \
+    fi; \
+    rm -rf /var/db/pkg/repos/*
 
 ENV SHIORI_HTTP_PORT=8080
 ENV SHIORI_DIR=/var/db/shiori
