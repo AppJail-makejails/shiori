@@ -1,9 +1,5 @@
-INCLUDE options/options.makejail
+ARG shiori_from=ghcr.io/appjail-makejails/shiori
+ARG shiori_tag=latest
 
-ARG shiori_tag=14.3
-ARG shiori_ajspec=gh+AppJail-makejails/shiori
-
-FROM --entrypoint "${shiori_ajspec}" shiori:${shiori_tag}
-
-SYSRC shiori_enable=YES
-SERVICE shiori start
+OPTION overwrite=force
+OPTION from=${shiori_from}:${shiori_tag}
