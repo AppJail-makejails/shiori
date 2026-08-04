@@ -1,5 +1,6 @@
 ARG shiori_from=ghcr.io/appjail-makejails/shiori
 ARG shiori_tag=latest
 
+OPTION container=boot
 OPTION overwrite=force
 OPTION from=${shiori_from}:${shiori_tag}
