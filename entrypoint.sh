@@ -6,7 +6,7 @@ set -e
 
 create_user
 
-chown -R noroot:noroot /var/db/shiori
+change_owner /var/db/shiori
 
 if [ $# -eq 0 ]; then
     set -- shiori server
