@@ -14,7 +14,7 @@ LABEL org.opencontainers.image.title="Shiori" \
 RUN set -xe; \
     \
     pkg update; \
-    pkg install -U shiori; \
+    pkg install shiori; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
