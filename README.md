@@ -38,7 +38,7 @@ WARN[2026-07-22T01:14:30-04:00] SHIORI_HTTP_SECRET_KEY is not set, using random 
 
 ### Environment (OCI image)
 
-* `SHIORI_HTTP_SECRET_KEY` (mandatory): Secret key for session signing. Without it, sessions are invalidated on every restart
+* `SHIORI_HTTP_SECRET_KEY` (optional): Secret key for session signing. Without it, sessions are invalidated on every restart
 * `PGID` (default: `1000`): Equivalent to `PUID` but for the Process Group ID.
 * `PUID` (default: `1000`): Process User ID for the container's main process, allowing you to match the owner of files written to mounted host volumes to your host system's user. Writable volumes are changed based on this environment variable.
 * `UMASK` (default: `0022`): Override default umask setting.
